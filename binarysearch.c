@@ -1,4 +1,4 @@
-'''704. Binary Search
+/*704. Binary Search
 Easy
 Topics
 premium lock icon
@@ -36,7 +36,7 @@ Constraints:
 All the integers in nums are unique.
 nums is sorted in ascending order.
 
-code''' 
+code*/
 
 
 int search(int* nums, int numsSize, int target) {
